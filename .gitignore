@@ -1,0 +1,37 @@
+# Safe-by-default root allowlist: personal files and new exports are ignored.
+/*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/CHANGELOG.md
+!/requirements.txt
+!/app.py
+!/job_database.py
+!/rank_jobs.py
+!/match_jobs.py
+!/test_*.py
+!/smartjob/
+/smartjob/*
+!/smartjob/*.py
+!/.streamlit/
+/.streamlit/*
+!/.streamlit/config.toml
+!/.github/
+/.github/*
+!/.github/workflows/
+/.github/workflows/*
+!/.github/workflows/tests.yml
+# Never commit private data, credentials, document files or environments.
+**/__pycache__/
+**/*.pyc
+**/*.db
+**/*.db-*
+**/*.sqlite*
+**/job_preferences.json
+**/secrets.toml
+**/.env*
+**/*.pdf
+**/*.docx
+**/*.csv
+**/*.xlsx
+**/.venv/
