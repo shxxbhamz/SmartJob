@@ -35,3 +35,7 @@
 **/*.csv
 **/*.xlsx
 **/.venv/
+# Public demonstration screenshots
+!/screenshots/
+/screenshots/*
+!/screenshots/*.png
